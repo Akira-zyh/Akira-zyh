@@ -1,5 +1,5 @@
 # 💫 About Me:
-- 🌱 I’m currently learning **Artificial Intelligence**
+- 🌱 I’m currently learning **JEPA world model**.
 
 
 ## 🌐 Socials:
